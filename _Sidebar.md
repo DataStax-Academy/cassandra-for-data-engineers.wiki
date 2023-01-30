@@ -1,8 +1,7 @@
 **🏠 [Home](https://github.com/DataStax-Academy/cassandra-for-data-engineers/wiki)**
 
-**🏁 [I - Solution Architecture](#)**
-1. [Step11](#)
-2. [Step12)(#)
+<h3><a href="https://github.com/DataStax-Academy/cassandra-for-data-engineers/wiki/Solution-Architecture">Solution Architecture</a></h3>
+<li><a href="#">SlideDeck</a></li>
 
 <h3><a href="https://github.com/DataStax-Academy/cassandra-for-data-engineers/wiki/Storage-in-Cassandra">Storage in Cassandra</a></h3>
 <li><a href="https://github.com/DataStax-Academy/cassandra-for-data-engineers/blob/main/courses/2%20-%20Storage%20in%20Cassandra.pdf">SlideDeck</a>
