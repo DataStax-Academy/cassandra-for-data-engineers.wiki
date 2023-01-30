@@ -1,16 +1,7 @@
 
 ## Setup - Initialize your environment
 
-#### `✅.setup-01`- Open your Environment
-
-**Gitpod:**
-Gitpod is a cloud-based integrated development environment (IDE) that allows developers to build, test and run applications directly in their web browser. It provides preconfigured dev environments for GitHub projects, so developers can start coding immediately without setting up local environment. Gitpod saves time and streamlines the development process.
-
-> ↗️ _Right Click and select open as a new Tab..._
->
-> [![Open in Gitpod](https://gitpod.io/button/open-in-gitpod.svg)](https://gitpod.io/[#<your-repository-url>](https://github.com/DataStax-Academy/cassandra-for-data-engineers))
-
-#### `✅.setup-02`- Create an Astra Account
+#### `✅.setup-01`- Create an Astra Account
 
 **Datastax Astra:**
 Datastax Astra is a cloud-native, fully managed database-as-a-service (DBaaS) based on Apache Cassandra. It provides a scalable, performant and highly available database solution without the operational overhead of managing Cassandra clusters. Astra supports both SQL and NoSQL APIs, and includes features like backup and restore, monitoring and alerting, and access control. It enables developers to focus on application development while the database infrastructure is managed by Datastax.
@@ -20,7 +11,7 @@ Datastax Astra is a cloud-native, fully managed database-as-a-service (DBaaS) ba
 ![](https://github.com/DataStax-Academy/cassandra-for-data-engineers/blob/main/images/setup-astra-1.png?raw=true)
 
 
-#### `✅.setup-03`- Create an Astra Token
+#### `✅.setup-02`- Create an Astra Token
 
 - Locate `Settings` (#1) in the menu on the left, then `Token Management` (#2) 
 
@@ -31,6 +22,14 @@ Datastax Astra is a cloud-native, fully managed database-as-a-service (DBaaS) ba
 - Copy your token in the clip board. With this token we will now create what is needed for the training.
 
 
+#### `✅.setup-3`- Open your Environment
+
+**Gitpod:**
+Gitpod is a cloud-based integrated development environment (IDE) that allows developers to build, test and run applications directly in their web browser. It provides preconfigured dev environments for GitHub projects, so developers can start coding immediately without setting up local environment. Gitpod saves time and streamlines the development process.
+
+> ↗️ _Right Click and select open as a new Tab..._
+>
+> [![Open in Gitpod](https://gitpod.io/button/open-in-gitpod.svg)](https://gitpod.io/[#<your-repository-url>](https://github.com/DataStax-Academy/cassandra-for-data-engineers))
 
 
 #### `✅.setup-04`- Setup Astra CLI
