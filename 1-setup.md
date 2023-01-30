@@ -3,32 +3,21 @@
 
 #### `✅.setup-01`- Open your Environment
 
-<details>
-<summary><i>Click here to learn more about gitpod</i></summary>
-<hr>
-<b>Gitpod</b>
-<p>
- Gitpod is an IDE based on VSCode deployed in the cloud.
-</p>
-<hr>
-</details>
-
+**Gitpod:**
+Gitpod is a cloud-based integrated development environment (IDE) that allows developers to build, test and run applications directly in their web browser. It provides preconfigured dev environments for GitHub projects, so developers can start coding immediately without setting up local environment. Gitpod saves time and streamlines the development process.
 
 > ↗️ _Right Click and select open as a new Tab..._
+>
+> [![Open in Gitpod](https://gitpod.io/button/open-in-gitpod.svg)](https://gitpod.io/[#<your-repository-url>](https://github.com/DataStax-Academy/cassandra-for-data-engineers))
 
-<a href="https://github.com/DataStax-Academy/cassandra-for-data-engineers">
-  <img src="https://dabuttonfactory.com/button.png?t=Start+Your+Gitpod+IDE&f=Open+Sans-Bold&ts=16&tc=fff&hp=20&vp=10&c=11&bgt=unicolored&bgc=0b5394" />
-</a>
+#### `✅.setup-02`- Create an Astra Account
 
-#### `✅.setup-02`- Create your Astra Account
+**Datastax Astra:**
+Datastax Astra is a cloud-native, fully managed database-as-a-service (DBaaS) based on Apache Cassandra. It provides a scalable, performant and highly available database solution without the operational overhead of managing Cassandra clusters. Astra supports both SQL and NoSQL APIs, and includes features like backup and restore, monitoring and alerting, and access control. It enables developers to focus on application development while the database infrastructure is managed by Datastax.
 
-<details>
-<summary>Learn more about Astra</summary>
-<p>
+![](https://github.com/DataStax-Academy/cassandra-for-data-engineers/blob/main/images/setup-astra-1.png?raw=true)
 
-```
-ASTRA is the simplest way to run both Cassandra and Pulsar with zero operations at all - just push the button and get your clusters. No credit card required.
-```
+- 
 </p>
 </details>
 
