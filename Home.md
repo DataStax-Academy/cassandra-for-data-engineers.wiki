@@ -1,6 +1,5 @@
-Welcome to the cassandra-for-data-engineers wiki!
 
-## 📋 Table of contents
+## 📋 Schedule
 
 <table>
     <tr>
