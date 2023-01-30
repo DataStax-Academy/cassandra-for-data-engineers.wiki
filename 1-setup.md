@@ -10,7 +10,6 @@ Datastax Astra is a cloud-native, fully managed database-as-a-service (DBaaS) ba
 
 ![](https://github.com/DataStax-Academy/cassandra-for-data-engineers/blob/main/images/setup-astra-1.png?raw=true)
 
-
 #### `✅.setup-02`- Create an Astra Token
 
 - Locate `Settings` (#1) in the menu on the left, then `Token Management` (#2) 
@@ -21,6 +20,7 @@ Datastax Astra is a cloud-native, fully managed database-as-a-service (DBaaS) ba
 
 - Copy your token in the clip board. With this token we will now create what is needed for the training.
 
+![](https://github.com/DataStax-Academy/cassandra-for-data-engineers/blob/main/images/setup-astra-3.png?raw=true)
 
 #### `✅.setup-3`- Open your Environment
 
@@ -34,7 +34,7 @@ Gitpod is a cloud-based integrated development environment (IDE) that allows dev
 
 #### `✅.setup-04`- Setup Astra CLI
 
-> Information: More information on the Astra Cli in the [reference documentation](https://awesome-astra.github.io/docs/pages/astra/astra-cli/)
+**Astra CLI: ** The Astra CLI is a command-line interface (CLI) tool for managing Apache Cassandra databases hosted on Datastax Astra. It allows developers to perform tasks like creating and managing databases, executing Cassandra queries, and managing security and access control. The Astra CLI simplifies database management and provides an alternative to the Astra web interface, enabling automation and integration with other tools and workflows.
 
 - Open a new terminal and enter the following command paste your token when asked.
 
