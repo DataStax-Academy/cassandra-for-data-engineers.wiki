@@ -36,11 +36,11 @@ Gitpod is a cloud-based integrated development environment (IDE) that allows dev
 
 > ↗️ _Right Click and select open as a new Tab..._
 >
-> [![Open in Gitpod](https://gitpod.io/button/open-in-gitpod.svg)](https://gitpod.io/[#<your-repository-url>](https://github.com/DataStax-Academy/cassandra-for-data-engineers))
+> [![Open in Gitpod](https://gitpod.io/#https://github.com/DataStax-Academy/cassandra-for-data-engineers)
 
 #### `✅.04`- Setup Astra CLI
 
-**Astra CLI: ** The Astra CLI is a command-line interface (CLI) tool for managing Apache Cassandra databases hosted on Datastax Astra. It allows developers to perform tasks like creating and managing databases, executing Cassandra queries, and managing security and access control. The Astra CLI simplifies database management and provides an alternative to the Astra web interface, enabling automation and integration with other tools and workflows.
+**Astra CLI:** The Astra CLI is a command-line interface (CLI) tool for managing Apache Cassandra databases hosted on Datastax Astra. It allows developers to perform tasks like creating and managing databases, executing Cassandra queries, and managing security and access control. The Astra CLI simplifies database management and provides an alternative to the Astra web interface, enabling automation and integration with other tools and workflows.
 
 - Open a new terminal and enter the following command paste your token when asked.
 
