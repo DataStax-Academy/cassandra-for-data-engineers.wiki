@@ -6,7 +6,7 @@
 
 **[II - Storage in Cassandra](https://github.com/DataStax-Academy/cassandra-for-data-engineers/wiki/Storage-in-Cassandra)**
 1. [Database Initialization](https://github.com/DataStax-Academy/cassandra-for-data-engineers/wiki/Storage-in-Cassandra#lab1---database-initialization)
-2. [User Interface)(https://github.com/DataStax-Academy/cassandra-for-data-engineers/wiki/Storage-in-Cassandra#lab2---user-interface)
+2. [User Interface](https://github.com/DataStax-Academy/cassandra-for-data-engineers/wiki/Storage-in-Cassandra#lab2---user-interface)
 
 **[III - Event Streaming](#)**
 1. [Step31](#)
