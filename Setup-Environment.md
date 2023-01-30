@@ -8,8 +8,8 @@
 - [03. Open your Environment](#03--open-your-environment)
 - [04. Setup Astra CLI](#04--setup-astra-cli)
 - [05. Create Database](#05--create-database)
-- [06. Create Schema](#06--create-database)
-- [07. Import Dataset](#07--create-database)
+- [06. Create Schema](#06--create-schema)
+- [07. Import Dataset](#07--import-dataset)
 
 #### `✅.01`- Create an Astra Account
 
@@ -217,7 +217,7 @@ describe tables;
 > token@cqlsh:booking> 
 > ```
 
-
+- **Create table `locations` and populate with referential data**
 
 ```sql
 CREATE TABLE IF NOT EXISTS locations (
@@ -227,6 +227,77 @@ CREATE TABLE IF NOT EXISTS locations (
    pitch text,
    hotel_count counter,
    PRIMARY KEY((location_type), country, city, pitch)
+);
+
+UPDATE locations SET hotel_count=location_count+72 
+WHERE location_type='hotels' 
+AND country='Italy' 
+AND city='Milan'
+AND pitch='capital of fashion and Opera';
+
+UPDATE locations SET hotel_count=hotel_count+132 
+WHERE location_type='hotels' 
+AND country='Spain' 
+AND city='Barcelona'
+AND pitch='Architecture, delicious cuisine, and lively atmosphere';
+
+UPDATE locations SET hotel_count=hotel_count+81 
+WHERE location_type='hotels' 
+AND country='Austria' 
+AND city='Vienna'
+AND pitch='Rich history and cultural heritage';
+
+UPDATE locations SET hotel_count=hotel_count+356 
+WHERE location_type='hotels' 
+AND country='United Kingdom'
+AND city='London'
+AND pitch='Vibrant with a bustling cosmopolitan atmosphere';
+
+UPDATE locations SET hotel_count=hotel_count+263 
+WHERE location_type='hotels' 
+AND country='France' 
+AND city='Paris'
+AND pitch='The romantic city';
+
+UPDATE locations SET hotel_count=hotel_count+83 
+WHERE location_type='hotels' 
+AND country='Netherlands' 
+AND city='Amsterdam'
+AND pitch='Canals, museums, and liberal culture';
+```
+
+- **Check the content of the table `locations`
+
+```sql
+select * from locations;
+```
+
+> 🖥️ `output`
+>
+> ```
+> location_type | country        | city      | pitch                                                  | hotel_count
+>---------------+----------------+-----------+--------------------------------------------------------+-------------
+>        hotels |        Austria |    Vienna |                     Rich history and cultural heritage |          81
+>        hotels |         France |     Paris |                                      The romantic city |         263
+>        hotels |    Netherlands | Amsterdam |                   Canals, museums, and liberal culture |          83
+>        hotels |          Spain | Barcelona | Architecture, delicious cuisine, and lively atmosphere |         264
+>        hotels | United Kingdom |    London |        Vibrant with a bustling cosmopolitan atmosphere |         356
+
+- **Create the 3 tables `hotel_details`, `hotels_by_location`, `reviews_by_hotel`**
+
+```sql
+CREATE TABLE IF NOT EXISTS hotel_details (
+   uid        uuid,
+   name       text,
+   country    text,
+   city       text,
+   price      int,
+   address    text,
+   thumbnail  text,
+   longitude  double,
+   latitude   double,
+   avg_rate   double,
+   PRIMARY KEY ((uid))
 );
 
 CREATE TABLE IF NOT EXISTS hotels_by_location (
@@ -241,41 +312,44 @@ CREATE TABLE IF NOT EXISTS hotels_by_location (
    review_count       int,
    days_since_review  int,
    PRIMARY KEY ((country), city, uid)
-) WITH CLUSTERING ORDER BY (city ASC, rate DESC, uid ASC);
-
-CREATE TABLE IF NOT EXISTS hotel_details (
-   uid        uuid,
-   name       text,
-   country    text,
-   city       text,
-   price      int,
-   address    text,
-   thumbnail  text,
-   longitude  double,
-   latitude   double,
-   avg_rate   double,
-   PRIMARY KEY ((uuid));
-)
+);
 
 CREATE TABLE IF NOT EXISTS reviews_by_hotel (
    hotel_uid                   uuid,
    review_uid                  timeuuid,
-   review_date                 date,
-   additional_scoring          double,
    negative_review             text,
    negative_review_words       int,
    positive_review             text,
    positive_review_words       int,
+   additional_scoring          int,
    reviewer_nationality        text,
    reviewer_score              double,
-   reviewer_reviews_count      double,                      
+   reviewer_reviews_count      int,
+   flag_processed              boolean,
+   flag_validated              boolean,
    PRIMARY KEY ((hotel_uid), review_uid)
 ) WITH CLUSTERING ORDER BY (review_uid DESC);
 ```
 
-Learn about the data model 
-| Table         | Description     |
-|--------------|-----------|
-| `locations` | Slider  |
-| `hotels_by_location` | botton of page |
+- You have now 4 tables
+
+```cql
+describe tables;
+```
+
+> 🖥️ `output`
+>
+> ```
+> hotel_details  hotels_by_location  locations  reviews_by_hotel
+> ```
+
+- **You can now quit `cqlsh` with `quit` command**
+
+```sql
+quit;
+```
+
+
+#### `✅.07`- Import Dataset
+
 
