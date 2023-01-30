@@ -25,7 +25,7 @@ Have you ever wondered what it takes to design a distributed data processing sol
     </tr>
     <tr>
         <td>09:00 - 09:45</td>
-        <td><b>Solution Architecture</b>
+        <td><b><a href="https://github.com/DataStax-Academy/cassandra-for-data-engineers/wiki/Solution-Architecture">Solution Architecture</a></b>
             <ul> 
                 <li><a href="#" target="_blank">Slidedeck</a></li>
            </ul>
