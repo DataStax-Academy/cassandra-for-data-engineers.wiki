@@ -1,8 +1,7 @@
 
-## Setup - Initialize your environment
+## Storage in Cassandra
 
-#### In this page
-
+**LAB1**
 - [01. Create an Astra Account](#01--create-an-astra-account)
 - [02. Create an Astra Token](#02--create-an-astra-token)
 - [03. Open your Environment](#03--open-your-environment)
@@ -10,6 +9,14 @@
 - [05. Create Database](#05--create-database)
 - [06. Create Schema](#06--create-schema)
 - [07. Import Dataset](#07--import-dataset)
+
+**LAB2**
+- [01. Configuration](#01--configuration)
+- [02. Start Application](#02--start-application)
+- [03. Netlify Functions](#03--netlify-functions)
+- [04. Netlify Deployment](#04--netlify-Deployment)
+
+### Lab1 - Database Initialization
 
 #### `✅.01`- Create an Astra Account
 
@@ -351,5 +358,34 @@ quit;
 
 
 #### `✅.07`- Import Dataset
+
+## Lab2 - User Interface
+
+#### `✅.01`- Configuration
+
+```
+todo
+```
+
+#### `✅.02`- Start Application
+
+```
+todo
+```
+
+#### `✅.03`- Netlify Functions
+
+```
+todo
+```
+
+#### `✅.04`- Netlify Deployment
+
+```
+todo
+```
+
+
+
 
 
