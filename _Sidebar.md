@@ -4,14 +4,9 @@
 1. [Step11](#)
 2. [Step12)(#)
 
-<ul><h3><a href="https://github.com/DataStax-Academy/cassandra-for-data-engineers/wiki/Storage-in-Cassandra">Storage in Cassandra</a></h3>
+<h3><a href="https://github.com/DataStax-Academy/cassandra-for-data-engineers/wiki/Storage-in-Cassandra">Storage in Cassandra</a></h3>
 <li><a href="https://github.com/DataStax-Academy/cassandra-for-data-engineers/wiki/Storage-in-Cassandra#lab1---database-initialization">Database Initialization</a>
-<li>User Interface
-</ul>
-
-**[II - Storage in Cassandra](https://github.com/DataStax-Academy/cassandra-for-data-engineers/wiki/Storage-in-Cassandra)**
-- [Database Initialization](https://github.com/DataStax-Academy/cassandra-for-data-engineers/wiki/Storage-in-Cassandra#lab1---database-initialization)
-- [User Interface](https://github.com/DataStax-Academy/cassandra-for-data-engineers/wiki/Storage-in-Cassandra#lab2---user-interface)
+<li><a href="https://github.com/DataStax-Academy/cassandra-for-data-engineers/wiki/Storage-in-Cassandra#lab2---user-interface" >User Interface</a>
 
 **[III - Event Streaming](#)**
 1. [Step31](#)
