@@ -3,10 +3,10 @@
 
 #### In this page
 
-- [01. Create an Astra Account](#)
-- [02. Create an Astra Token](#)
-- [03. Open your Environment](#)
-- [04. Setup Astra CLI](#)
+- [01. Create an Astra Account](#01--create-an-astra-account)
+- [02. Create an Astra Token](#02--create-an-astra-token)
+- [03. Open your Environment](#03--open-your-environment)
+- [04. Setup Astra CLI](#04--setup-astra-cli)
 
 #### `✅.01`- Create an Astra Account
 
