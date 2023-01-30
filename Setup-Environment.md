@@ -7,6 +7,9 @@
 - [02. Create an Astra Token](#02--create-an-astra-token)
 - [03. Open your Environment](#03--open-your-environment)
 - [04. Setup Astra CLI](#04--setup-astra-cli)
+- [05. Create Database](#05--create-database)
+- [06. Create Schema](#06--create-database)
+- [07. Import Dataset](#07--create-database)
 
 #### `✅.01`- Create an Astra Account
 
@@ -178,13 +181,43 @@ astra db get data_engineer
 > +------------------------+-----------------------------------------+
 > ```
 
-*Congratulations your environment is all set, let's start the labs !*
+#### `✅.06`- Create schema
+
+- **Start `cqlsh` on the database**
+
+```bash
+astra db cqlsh data_engineer -k booking
+```
+
+> 🖥️ `output`
+>
+> ```
+> [INFO]  Downloading Cqlshell, please wait...
+> [INFO]  Installing  archive, please wait...
+> [INFO]  Secure connect bundles have been downloaded.
+> [INFO]  
+> Cqlsh is starting, please wait for connection establishment...
+> Connected to cndb at 127.0.0.1:9042.
+> [cqlsh 6.8.0 | Cassandra 4.0.0.6816 | CQL spec 3.4.5 | Native protocol v4]
+> Use HELP for help.
+> token@cqlsh:booking> 
+>
+
+- **The keyspace is empty, list the tables**
+
+```
+describe tables;
+```
+
+> 🖥️ `output`
+>
+> ```
+> <empty>
+> 
+> token@cqlsh:booking> 
+> ```
 
 
-
-## LAB 1 - System of record
-
-- Create the data model for system of record
 
 ```sql
 CREATE TABLE IF NOT EXISTS locations (
