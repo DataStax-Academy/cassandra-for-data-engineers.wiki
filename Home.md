@@ -21,7 +21,7 @@ Have you ever wondered what it takes to design a distributed data processing sol
     </tr>
     <tr>
         <td>08:30 - 09:00</td>
-        <td>Keynote and HouseKeeping</td>
+        <td>Good morning everyone and welcome to our Apache Cassandra training day! Now, I know what you're thinking, "Why do I have to be here learning about a database when I could be at home binge-watching my favorite show?" Well, fear not my friends, because by the end of the day, you'll be a Cassandra pro, and you can impress all your friends with your newfound knowledge. So sit back, relax, and let's start this journey to becoming a Cassandra wizard!</td>
     </tr>
     <tr>
         <td>09:00 - 09:45</td>
