@@ -516,6 +516,8 @@ netlify dev
 gp preview $(gp url 8888)
 ```
 
+![](https://github.com/DataStax-Academy/cassandra-for-data-engineers/blob/main/images/gitpod-webui-1.png?raw=true)
+
 - You can also open this website on a dedicated browser, the proper url is the result of 
 
 ```
