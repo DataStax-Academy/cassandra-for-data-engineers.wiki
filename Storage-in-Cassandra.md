@@ -353,8 +353,78 @@ describe tables;
 quit;
 ```
 
-
 #### `✅.07`- Import Dataset
+
+- Populate table `hotel_details` from the csv
+
+```
+astra db load data_engineer -k booking \
+     -t hotel_details \
+     -url ./labs/lab1-database-initialization/hotel_details.csv
+```
+
+
+> 🖥️ `output`
+>
+> ```
+> [INFO]  Downloading Dsbulk, please wait...
+> [INFO]  Installing  archive, please wait...
+> [INFO]  Secure connect bundles have been downloaded.
+> [INFO]  RUNNING: /home/gitpod/.astra/dsbulk-1.10.0/bin/dsbulk load -u token -p ....
+> [INFO]  DSBulk is starting please wait ...
+> Username and password provided but auth provider not specified, inferring PlainTextAuthProvider
+> A cloud secure connect bundle was provided: ignoring all explicit contact points.
+> A cloud secure connect bundle was provided and selected operation performs writes: changing default consistency level to LOCAL_QUORUM.
+> Operation directory: /workspace/cassandra-for-data-engineers/logs/LOAD_20230130-122602-093960
+> Setting executor.maxPerSecond not set when connecting to DataStax Astra: applying a limit of 9,000 ops/second based on the number of coordinators (3).
+> If your Astra database has higher limits, please define executor.maxPerSecond explicitly.
+> total | failed | rows/s | p50ms |  p99ms | p999ms | batches
+> 1,262 |      0 |  1,012 | 96.11 | 167.77 | 175.11 |    1.00
+> Operation LOAD_20230130-122602-093960 completed successfully in less than one second.
+> Checkpoints for the current operation were written to checkpoint.csv.
+> To resume the current operation, re-run it with the same settings, and add the following command line flag:
+> --dsbulk.log.checkpoint.file=/workspace/cassandra-for-data-engineers/logs/LOAD_20230130-122602-093960/checkpoint.csv
+```
+
+- Display an extract of the table.
+
+```
+astra db cqlsh data_engineer \
+ -e "SELECT city,country,address,avg_rate FROM booking.hotel_details LIMIT 10"
+```
+
+> 🖥️ `output`
+>
+> ```
+> [INFO]  Secure connect bundles have been downloaded.
+> [INFO]  Cqlsh is starting, please wait for connection establishment...
+>
+> city      | country        | address                                                                        | avg_rate
+> -----------+----------------+--------------------------------------------------------------------------------+----------
+>  Amsterdam |    Netherlands |                      De Boelelaan 2 Zuideramstel 1083 HJ Amsterdam Netherlands |      7.7
+>      Paris |         France |                                    51 Rue de Malte 11th arr 75011 Paris France |      8.9
+>  Barcelona |          Spain |                                  Calabria 90 92 Eixample 08015 Barcelona Spain |      8.8
+>      Paris |         France |                                    8 rue Laferriere 9th arr 75009 Paris France |      8.7
+>  Barcelona |          Spain |                               La Rambla 109 Ciutat Vella 08002 Barcelona Spain |      9.2
+>  Amsterdam |    Netherlands | Nieuwezijds Voorburgwal 67 Amsterdam City Center 1012 RE Amsterdam Netherlands |      8.9
+>      Milan |          Italy |                               Via Medici 3 Milan City Center 20123 Milan Italy |        8
+>     London | United Kingdom |                       10 Monmouth Street Camden London WC2H 9HB United Kingdom |      9.4
+>  Barcelona |          Spain |                            Magdalenes 13 15 Ciutat Vella 08002 Barcelona Spain |      9.4
+>      Paris |         France |                                10 rue Chateaubriand 8th arr 75008 Paris France |      8.2
+> 
+> (10 rows)
+> ```
+
+
+- Populate table `hotels_by_location` from the csv
+
+```
+```
+
+- Populate table `reviews_by_hotel` from the csv
+
+```
+```
 
 ## Lab2 - User Interface
 
