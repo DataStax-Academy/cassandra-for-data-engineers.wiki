@@ -15,25 +15,23 @@ Gitpod is a cloud-based integrated development environment (IDE) that allows dev
 **Datastax Astra:**
 Datastax Astra is a cloud-native, fully managed database-as-a-service (DBaaS) based on Apache Cassandra. It provides a scalable, performant and highly available database solution without the operational overhead of managing Cassandra clusters. Astra supports both SQL and NoSQL APIs, and includes features like backup and restore, monitoring and alerting, and access control. It enables developers to focus on application development while the database infrastructure is managed by Datastax.
 
+- Access [https://astra.datastax.com](https://astra.datastax.com) and register with `Google` or `Github` account
+
 ![](https://github.com/DataStax-Academy/cassandra-for-data-engineers/blob/main/images/setup-astra-1.png?raw=true)
 
-- 
-</p>
-</details>
 
-Leveraging [Database creation guide](https://awesome-astra.github.io/docs/pages/astra/create-instance/#c-procedure) create a database. *Right-Click the button* with *Open in a new TAB.*
+#### `✅.setup-03`- Create an Astra Token
 
-The Astra registration page should have opened with Gitpod, if not use [this link](https://astra.dev/yt-9-14).
+- Locate `Settings` (#1) in the menu on the left, then `Token Management` (#2) 
 
-#### `✅.setup-03`- Create Astra Credentials (token): Create an application token by following <a href="https://awesome-astra.github.io/docs/pages/astra/create-token/" target="_blank">these instructions</a>. 
+- Select the role `Organization Administrator` before clicking `[Generate Token]`
 
-> Your token should look like: `AstraCS:....`
+![](https://github.com/DataStax-Academy/cassandra-for-data-engineers/blob/main/images/setup-astra-2.png?raw=true)
 
-> **⚠️ Important**
-> ```
-> The instructor will show you on screen how to create a token 
-> but will have to destroy to token immediately for security reasons.
-> ```
+- Copy your token in the clip board. With this token we will now create what is needed for the training.
+
+
+
 
 #### `✅.setup-04`- Setup Astra CLI
 
