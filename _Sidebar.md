@@ -1,4 +1,4 @@
-**🏠 [Home](https://github.com/DataStax-Academy/cassandra-for-data-engineer/wiki/)**
+**🏠 [Home](https://github.com/DataStax-Academy/cassandra-for-data-engineers/wiki)**
 
 **🏁 [I - Solution Architecture](#)**
 1. [Step11](#)
