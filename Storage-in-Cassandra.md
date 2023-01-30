@@ -462,7 +462,7 @@ cd /workspace/cassandra-for-data-engineers/labs/lab2-user-interface/hotel-review
 astra db create-dotenv data_engineer -k booking
 ```
 
-- Check the content with:
+- **Check the content with:**
 
 ```
 cat .env | grep ASTRA
@@ -475,7 +475,7 @@ cat .env | grep ASTRA
 ```
 npm install -g netlify-cli
 npm install
-``
+```
 
 - **Start the application with the following**
 
@@ -510,7 +510,7 @@ netlify dev
 > react-scripts start
 > ```
 
-- In a second terminal open the preview with the following
+- **In a second terminal open the preview with the following**
 
 ```
 gp preview $(gp url 8888)
@@ -518,28 +518,10 @@ gp preview $(gp url 8888)
 
 ![](https://github.com/DataStax-Academy/cassandra-for-data-engineers/blob/main/images/gitpod-webui-1.png?raw=true)
 
-- You can also open this website on a dedicated browser, the proper url is the result of 
+- **You can also open this website on a dedicated browser, this is how to get url**
 
 ```
 gp url 8888
-```
-
-Cool Right ?
-
-```
-       ██╗    ██╗███████╗██╗     ██╗          
-       ██║    ██║██╔════╝██║     ██║          
-       ██║ █╗ ██║█████╗  ██║     ██║          
-       ██║███╗██║██╔══╝  ██║     ██║          
-       ╚███╔███╔╝███████╗███████╗███████╗     
-        ╚══╝╚══╝ ╚══════╝╚══════╝╚══════╝     
-                                              
-       ██████╗  ██████╗ ███╗   ██╗███████╗██╗ 
-       ██╔══██╗██╔═══██╗████╗  ██║██╔════╝██║ 
-       ██║  ██║██║   ██║██╔██╗ ██║█████╗  ██║ 
-       ██║  ██║██║   ██║██║╚██╗██║██╔══╝  ╚═╝ 
-       ██████╔╝╚██████╔╝██║ ╚████║███████╗██╗ 
-       ╚═════╝  ╚═════╝ ╚═╝  ╚═══╝╚══════╝╚═╝ 
 ```
 
 #### `✅.03`- Netlify Functions
