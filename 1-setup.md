@@ -42,49 +42,59 @@ Gitpod is a cloud-based integrated development environment (IDE) that allows dev
 
 **Astra CLI:** The Astra CLI is a command-line interface (CLI) tool for managing Apache Cassandra databases hosted on Datastax Astra. It allows developers to perform tasks like creating and managing databases, executing Cassandra queries, and managing security and access control. The Astra CLI simplifies database management and provides an alternative to the Astra web interface, enabling automation and integration with other tools and workflows.
 
-- Open a new terminal and enter the following command paste your token when asked.
+- **Locate the terminal called `setup` and check that the CLI is available**
+
+```
+astra --version
+```
+
+> 🖥️ `output`
+>
+> ```
+> gitpod /workspace/cassandra-for-data-engineers (main) $ astra --version
+> 0.2
+> ```
+
+- **Trigger the setup command**
 
 ```
 astra setup
 ```
 
-> 🖥️ `setup-04 output`
+> 🖥️ `output`
 >
 > ```
->     _____            __                
->    /  _  \   _______/  |_____________   
->   /  /_\  \ /  ___/\   __\_  __ \__  \ 
->  /    |    \\___ \  |  |  |  | \// __ \_
-> \____|__  /____  > |__|  |__|  (____  /
->          \/     \/                   \/
+>     _____            __                  
+>    /  _  \   _______/  |_____________    
+>   /  /_\  \ /  ___/\   __\_  __ \__  \  
+>  /    |    \\___ \  |  |  |  | \// __ \_ 
+>  \____|__  /____  > |__|  |__|  (____  /
+>          \/     \/                   \/ 
+>            Version: 0.2
 > 
->         ------------------------
->         ---       SETUP      ---
->         ------------------------
+>  -----------------------
+>  ---      SETUP      ---
+>  -----------------------
 > 
-> 🔑 Enter token (starting with AstraCS...):
->
-> [cedrick.lunven@gmail.com]
-> ASTRA_DB_APPLICATION_TOKEN=AstraCS:AAAAAAAA
-```
-
-```
-> [What's NEXT ?]
-> You are all set.(configuration is stored in ~/.astrarc) You can now:
->    • Use any command, 'astra help' will get you the list
->    • Try with 'astra db list'
->    • Enter interactive mode using 'astra'
-> 
-> Happy Coding !
+> $ Enter an Astra token:
 > ```
 
-#### `✅.setup-05`- List your existing Users.
+- **Provide your token as asked (starting witg AstraCS:..)**
+
+> 🖥️ `output`
+>
+> ```
+> [OK]    Configuration has been saved.
+> [OK]    Enter 'astra help' to list available commands.
+> ```
+
+- **List your existing Users.**
 
 ```bash
 astra user list
 ```
 
-> 🖥️ `setup-05 output`
+> 🖥️ `output`
 >
 > ```
 > +--------------------------------------+-----------------------------+---------------------+
@@ -94,13 +104,22 @@ astra user list
 > +--------------------------------------+-----------------------------+---------------------+
 > ```
 
-#### `✅.setup-06`- Create database `data_engineer` and keyspace `booking` if they do not exist:
+#### `✅.05`- Create database
+
+- **Create database `data_engineer` with keyspace `booking`**
 
 ```bash
 astra db create data_engineer -k booking --if-not-exist --wait
 ```
 
-Let's analyze the command:
+> 🖥️ `Output`
+>
+> ```
+> [ INFO ] - Database 'data_engineer' already exist. Connecting to database.
+> [ INFO ] - Database 'data_engineer' has status 'MAINTENANCE' waiting to be 'ACTIVE' ...
+>[ INFO ] - Database 'data_engineer' has status 'ACTIVE' (took 7983 millis)
+> ```
+
 | Chunk         | Description     |
 |--------------|-----------|
 | `db create` | Operation executed `create` in group `db`  |
@@ -110,34 +129,34 @@ Let's analyze the command:
 | `--wait` | Make the command blocking until all expected operations are executed (timeout is 180s) |
 
 > **Note**: If the database already exist but has not been used for while the status will be `HIBERNATED`. The previous command will resume the db an create the new keyspace but it can take about a minute to execute.
-
-> 🖥️ `setup-06 output`
 >
 > ```
-> [ INFO ] - Database 'data_engineer' already exist. Connecting to database.
-> [ INFO ] - Database 'data_engineer' has status 'MAINTENANCE' waiting to be 'ACTIVE' ...
->[ INFO ] - Database 'data_engineer' has status 'ACTIVE' (took 7983 millis)
+> [OK]    Resuming Database 'com.dtsx.astra.sdk.db.domain.Database@406005b3' ...
+> [INFO]  Database 'data_engineer' has status 'RESUMING' waiting to be 'ACTIVE' ...
+> [INFO]  Database 'data_engineer' has status 'ACTIVE' (took 41466 millis)
+> [INFO]  Keyspace  'booking' already exists. Connecting to keyspace.
+> [OK]    Database 'data_engineer' is ready.
 > ```
 
-#### `✅.setup-07`- Check the status of database `data_engineer`
+- **Check the status of database `data_engineer`**
 
 ```bash
 astra db status data_engineer
 ```
 
-> 🖥️ `setup-07 output`
+> 🖥️ `output`
 >
 > ```
 > [ INFO ] - Database 'data_engineer' has status 'ACTIVE'
 > ```
 
-#### `✅.setup-08`- Get the informations for your database including the keyspace list
+- Get the informations for your database including the keyspace list
 
 ```bash
 astra db get data_engineer
 ```
 
-> 🖥️ `setup-08 output`
+> 🖥️ `output`
 >
 > ```
 > +------------------------+-----------------------------------------+
