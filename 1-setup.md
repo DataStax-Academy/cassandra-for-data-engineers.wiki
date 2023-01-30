@@ -36,7 +36,7 @@ Gitpod is a cloud-based integrated development environment (IDE) that allows dev
 
 > ↗️ _Right Click and select open as a new Tab..._
 >
-> [![Open in Gitpod](https://gitpod.io/#https://github.com/DataStax-Academy/cassandra-for-data-engineers)
+> [![Open in Gitpod](https://gitpod.io/button/open-in-gitpod.svg)](https://gitpod.io/#https://github.com/DataStax-Academy/cassandra-for-data-engineers)
 
 #### `✅.04`- Setup Astra CLI
 
