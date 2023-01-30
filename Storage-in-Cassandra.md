@@ -384,7 +384,7 @@ astra db load data_engineer -k booking \
 > Checkpoints for the current operation were written to checkpoint.csv.
 > To resume the current operation, re-run it with the same settings, and add the following command line flag:
 > --dsbulk.log.checkpoint.file=/workspace/cassandra-for-data-engineers/logs/LOAD_20230130-122602-093960/checkpoint.csv
-```
+> ```
 
 - Display an extract of the table.
 
@@ -419,31 +419,141 @@ astra db cqlsh data_engineer \
 - Populate table `hotels_by_location` from the csv
 
 ```
+astra db load data_engineer -k booking \
+     -t hotels_by_location \
+     -url ./labs/lab1-database-initialization/hotels_by_location.csv
 ```
+
+> 🖥️ `output`
+>
+> ```
+> total | failed | rows/s |  p50ms |  p99ms | p999ms | batches
+> 1,261 |      0 |  1,078 | 153.92 | 206.57 | 206.57 |   28.02
+> ```
 
 - Populate table `reviews_by_hotel` from the csv
 
 ```
+astra db load data_engineer -k booking \
+     -t reviews_by_hotel \
+     -url ./labs/lab1-database-initialization/reviews_by_hotel.csv
 ```
+
+> 🖥️ `output`
+>
+> ```
+> total | failed | rows/s |  p50ms |  p99ms | p999ms | batches
+> 9,809 |      0 |  5,515 | 117.67 | 183.50 | 201.33 |    7.17
+> ```
 
 ## Lab2 - User Interface
 
 #### `✅.01`- Configuration
 
+- Access the folder of the web ui
+
 ```
-todo
+cd /workspace/cassandra-for-data-engineers/labs/lab2-user-interface/hotel-reviews-ui
+```
+
+- Create the environment file `.env`
+
+```
+astra db create-dotenv data_engineer -k booking
+```
+
+- Check the content with:
+
+```
+cat .env | grep ASTRA
 ```
 
 #### `✅.02`- Start Application
 
+- **Install dependencies with `npm`**
+
 ```
-todo
+npm install -g netlify-cli
+npm install
+``
+
+- **Start the application with the following**
+
+```
+netlify dev
+```
+
+> 🖥️ `output`
+>
+> ```
+> ◈ Netlify Dev ◈
+> ◈ Ignored general context env var: LANG (defined in process)
+> ◈ Injected .env file env var: ASTRA_DB_APPLICATION_TOKEN
+> ◈ Injected .env file env var: ASTRA_DB_GRAPHQL_URL
+> ◈ Injected .env file env var: ASTRA_DB_GRAPHQL_URL_ADMIN
+> ◈ Injected .env file env var: ASTRA_DB_GRAPHQL_URL_PLAYGROUND
+> ◈ Injected .env file env var: ASTRA_DB_GRAPHQL_URL_SCHEMA
+> ◈ Injected .env file env var: ASTRA_DB_ID
+> ◈ Injected .env file env var: ASTRA_DB_KEYSPACE
+> ◈ Injected .env file env var: ASTRA_DB_REGION
+> ◈ Injected .env file env var: ASTRA_DB_REST_URL
+> ◈ Injected .env file env var: ASTRA_DB_REST_URL_SWAGGER
+> ◈ Injected .env file env var: ASTRA_DB_SECURE_BUNDLE_PATH
+> ◈ Injected .env file env var: ASTRA_DB_SECURE_BUNDLE_URL
+> ◈ Injected .env file env var: ASTRA_ORG_ID
+> ◈ Injected .env file env var: ASTRA_ORG_NAME
+> ◈ Injected .env file env var: ASTRA_ORG_TOKEN
+> ◈ Setting up local development server
+> ◈ Starting Netlify Dev with Create React App
+> 
+> hotel-reviews-ui@0.1.0 start
+> react-scripts start
+> ```
+
+- In a second terminal open the preview with the following
+
+```
+gp preview $(gp url 8888)
+```
+
+- You can also open this website on a dedicated browser, the proper url is the result of 
+
+```
+gp url 8888
+```
+
+Cool Right ?
+
+```
+       ██╗    ██╗███████╗██╗     ██╗          
+       ██║    ██║██╔════╝██║     ██║          
+       ██║ █╗ ██║█████╗  ██║     ██║          
+       ██║███╗██║██╔══╝  ██║     ██║          
+       ╚███╔███╔╝███████╗███████╗███████╗     
+        ╚══╝╚══╝ ╚══════╝╚══════╝╚══════╝     
+                                              
+       ██████╗  ██████╗ ███╗   ██╗███████╗██╗ 
+       ██╔══██╗██╔═══██╗████╗  ██║██╔════╝██║ 
+       ██║  ██║██║   ██║██╔██╗ ██║█████╗  ██║ 
+       ██║  ██║██║   ██║██║╚██╗██║██╔══╝  ╚═╝ 
+       ██████╔╝╚██████╔╝██║ ╚████║███████╗██╗ 
+       ╚═════╝  ╚═════╝ ╚═╝  ╚═══╝╚══════╝╚═╝ 
 ```
 
 #### `✅.03`- Netlify Functions
 
+To access data the application is using netlify functions. 
+
+- **Open a function**
+
 ```
-todo
+gp open /workspace/cassandra-for-data-engineers/labs/lab2-user-interface/hotel-reviews-ui/functions/getLocations.js
+```
+
+- **Access the data with the following get** _(the application must run)_
+
+```
+gp preview $(gp url 8888)/.netlify/functions/getLocations
 ```
 
 #### `✅.04`- Netlify Deployment
