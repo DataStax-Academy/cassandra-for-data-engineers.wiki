@@ -4,7 +4,7 @@
 1. [Step11](#)
 2. [Step12)(#)
 
-**[II - System of Record](#)**
+**[II - Storage in Cassandra](#Storage-in-Cassandra)**
 1. [Step21](#)
 2. [Step22)(#)
 
