@@ -1,14 +1,16 @@
 
 ## Setup - Initialize your environment
 
-#### `✅.setup-01`- Open Gitpod
+#### `✅.setup-01`- Open your Environment
 
 <details>
-<summary><b> Learn more about gitpod</b></summary>
+<summary><i>Click here to learn more about gitpod</i></summary>
 <hr>
-<li>Gitpod is an IDE based on VSCode deployed in the cloud.
-</ul>
+<b>Gitpod</b>
+<p>
+ Gitpod is an IDE based on VSCode deployed in the cloud.
 </p>
+<hr>
 </details>
 
 
@@ -21,9 +23,12 @@
 #### `✅.setup-02`- Create your Astra Account
 
 <details>
-<summary><b> Learn more about Astra</b></summary>
+<summary>Learn more about Astra</summary>
+<p>
+
+```
 ASTRA is the simplest way to run both Cassandra and Pulsar with zero operations at all - just push the button and get your clusters. No credit card required.
-</ul>
+```
 </p>
 </details>
 
