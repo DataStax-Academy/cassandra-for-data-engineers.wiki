@@ -542,7 +542,7 @@ gp preview $(gp url 8888)/.netlify/functions/getLocations
 
 #### `✅.04`- Netlify Deployment
 
-[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/DataStax-Academy/cassandra-for-data-engineers/)
+[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/DataStax-Academy/cassandra-for-data-engineers)
 
 
 
