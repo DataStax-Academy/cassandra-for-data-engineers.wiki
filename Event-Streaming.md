@@ -1,17 +1,10 @@
 **LAB3 - Pulsar Initialization**
 - [01. Create a tenant](#01--create-a-tenant)
 - [02. Explore Pulsar and create topics](#)
-- [03. Open your Environment](#03--open-your-environment)
-- [04. Setup Astra CLI](#04--setup-astra-cli)
-- [05. Create Database](#05--create-database)
-- [06. Create Schema](#06--create-schema)
-- [07. Import Dataset](#07--import-dataset)
 
-**LAB2 - User Interface**
-- [01. Configuration](#01--configuration)
-- [02. Start Application](#02--start-application)
-- [03. Netlify Functions](#03--netlify-functions)
-- [04. Netlify Deployment](#04--netlify-Deployment)
+**LAB4 - Streaming Components**
+- [01. Pulsar Functions](#01--configuration)
+- [02. Pulsar I/O](#02--start-application)
 
 ### Lab1 - Database Initialization
 
