@@ -1,6 +1,7 @@
 **LAB3 - Pulsar Initialization**
-- [01. Create a tenant with unique id](#)
-- [02. Create an Astra Token](#02--create-an-astra-token)
+- [01. Create a tenant](#)
+- [02. Explore Pulsar and create topics](#)
+
 - [03. Open your Environment](#03--open-your-environment)
 - [04. Setup Astra CLI](#04--setup-astra-cli)
 - [05. Create Database](#05--create-database)
@@ -44,14 +45,14 @@ We will use the CLI for everyone to share the same values for regions and cloud 
 astra streaming create ${TENANT}
 ```
 
-> 🖥️ `lab1-02 output`
+> 🖥️ `output`
 >
 > ```
-> [ INFO ] - Tenant 'trollsquad-abcdefghi' has being created.
+> [ INFO ] - Tenant 'booking-abcdefghi' has being created.
 >```
 
 
-#### `✅.lab1-03`- List your tenants
+- **List your tenants**
 
 ```bash
 astra streaming list
@@ -63,11 +64,12 @@ astra streaming list
 > +---------------------+-----------+----------------+----------------+
 > | name                | cloud     | region         | Status         |
 > +---------------------+-----------+----------------+----------------+
-> | trollsquad-abcdefghi| aws       | useast2        | active         |
+> | booking-abcdefghi.  | gcp       | us-east1       | active         |
 > +---------------------+-----------+----------------+----------------+
 
+#### `✅.02`- Explore Pulsar and create topics
 
-#### `✅.lab1-04`- Start `Pulsar-shell`
+- **2.1 - Start Pulsar Shell**
 
 > **Note** Pulsar shell is a fast and flexible shell for Pulsar cluster management, messaging, and more. It's great for quickly switching between different clusters, and can modify cluster or tenant configurations in an instant.
 
@@ -77,7 +79,7 @@ Astra CLI will download and install the software if needed. Then it will generat
 astra streaming pulsar-shell ${TENANT}
 ```
 
-> 🖥️ `lab1-04 output`
+> 🖥️ `Output`
 > ```
 > [ INFO ] - pulsar-shell first launch, downloading (~ 60MB), please wait...
 > [ INFO ] - pulsar-shell has been installed
@@ -85,40 +87,40 @@ astra streaming pulsar-shell ${TENANT}
 > Pulsar-shell is starting please wait for connection establishment...
 > Using directory: /home/gitpod/.pulsar-shell
 > Welcome to Pulsar shell!
->   Service URL: pulsar+ssl://pulsar-aws-useast2.streaming.datastax.com:6651
->   Admin URL: https://pulsar-aws-useast2.api.streaming.datastax.com
+>   Service URL: pulsar+ssl://pulsar-gcp-useast1.streaming.datastax.com:6651
+>   Admin URL: https://pulsar-gcp-useast1.api.streaming.datastax.com
 > 
 > Type help to get started or try the autocompletion (TAB button).
 > Type exit or quit to end the shell session.
 > 
-> default(pulsar-aws-useast2.streaming.datastax.com)> 
+> default(pulsar-gcp-useast2.streaming.datastax.com)> 
 > ```
 
-#### `✅.lab1-05`- Show namespaces in `pulsar-shell`
+- **2.2 - Show namespaces in `pulsar-shell`**
 
 ```bash
 admin namespaces list ${TENANT}
 ```
 
-> 🖥️ `lab1-05 output`
+> 🖥️ `Output`
 >
 > ```
-> trollsquad-abcdefghi/default
+> booking-abcdefghi/default
 >```
 
-#### `✅.lab1-06`- Show topics in `pulsar-shell` (empty)
+- **2.3 - Show topics in `pulsar-shell` (empty)**
 
 ```bash
 admin topics list ${TENANT}/default
 ```
 
-> 🖥️ `lab1-06 output`
+> 🖥️ `Output`
 >
 > ```
 > <empty>
 >```
 
-#### `✅.lab1-07`- Create our 4 working topics, one command after the other.
+- **2.3 - Create our 4 working topics, one command after the other.**
 
 - `rr-raw-in`
 
@@ -144,18 +146,18 @@ admin topics create persistent://${TENANT}/default/rr-restaurant-reviews
 admin topics create persistent://${TENANT}/default/rr-restaurant-anomalies
 ```
 
-- List the topics
+- **2.4 - List the topics**
 
 ```
 admin topics list ${TENANT}/default
 ```
 
-> 🖥️ `lab1-07 output`
+> 🖥️ `Output`
 > ```
-> persistent://trollsquad-abcdefghi/default/rr-raw-in
-> persistent://trollsquad-abcdefghi/default/rr-restaurant-anomalies
-> persistent://trollsquad-abcdefghi/default/rr-hotel-reviews
-> persistent://trollsquad-abcdefghi/default/rr-restaurant-reviews
+> persistent://booking-abcdefghi/default/rr-raw-in
+> persistent://booking-abcdefghi/default/rr-restaurant-anomalies
+> persistent://booking-abcdefghi/default/rr-hotel-reviews
+> persistent://booking-abcdefghi/default/rr-restaurant-reviews
 > ```
 
 Let's dig into what those topics are used for. The will be populated one after this other moving across the labs.
@@ -168,7 +170,7 @@ Let's dig into what those topics are used for. The will be populated one after t
 | `rr-restaurant-anomalies`| The analyzer will reject reviews there|
 
 
-#### `✅.lab1-08` -  Exit `pulsar-shell`
+- **2.5 - Exit `pulsar-shell`**
 
 ```bash
 exit
