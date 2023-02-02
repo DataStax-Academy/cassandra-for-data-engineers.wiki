@@ -1,7 +1,6 @@
 **LAB3 - Pulsar Initialization**
-- [01. Create a tenant](#)
+- [01. Create a tenant](#01--create-a-tenant)
 - [02. Explore Pulsar and create topics](#)
-
 - [03. Open your Environment](#03--open-your-environment)
 - [04. Setup Astra CLI](#04--setup-astra-cli)
 - [05. Create Database](#05--create-database)
@@ -18,7 +17,7 @@
 
 #### `✅.01`- Create a tenant
 
-- **Create a unique identifier**
+**1.1 - Create a unique identifier**
 
 > **Note**: Your tenant name must start with a lowercase alphabetic character. It can only contain lowercase alphanumeric characters, and hyphens (kebab-case), and the maximum length is 25.
 
@@ -35,7 +34,7 @@ echo $TENANT
 > booking-abcdefghi
 >```
 
-- **Create a Tenant with CLI**
+**1.2 - Create a Tenant with CLI**
 
 You can create a tenant from the user interface using [this tutorial](https://docs.datastax.com/en/astra-streaming/docs/astream-quick-start.html#create-a-tenant) but we will not use this today.
 
@@ -52,7 +51,7 @@ astra streaming create ${TENANT}
 >```
 
 
-- **List your tenants**
+**1.3 - List your tenants**
 
 ```bash
 astra streaming list
@@ -69,7 +68,7 @@ astra streaming list
 
 #### `✅.02`- Explore Pulsar and create topics
 
-- **2.1 - Start Pulsar Shell**
+**2.1 - Start Pulsar Shell**
 
 > **Note** Pulsar shell is a fast and flexible shell for Pulsar cluster management, messaging, and more. It's great for quickly switching between different clusters, and can modify cluster or tenant configurations in an instant.
 
@@ -96,7 +95,7 @@ astra streaming pulsar-shell ${TENANT}
 > default(pulsar-gcp-useast2.streaming.datastax.com)> 
 > ```
 
-- **2.2 - Show namespaces in `pulsar-shell`**
+**2.2 - Show namespaces in `pulsar-shell`**
 
 ```bash
 admin namespaces list ${TENANT}
@@ -120,7 +119,7 @@ admin topics list ${TENANT}/default
 > <empty>
 >```
 
-- **2.3 - Create our 4 working topics, one command after the other.**
+**2.3 - Create our 4 working topics, one command after the other.**
 
 - `rr-raw-in`
 
@@ -146,7 +145,7 @@ admin topics create persistent://${TENANT}/default/rr-restaurant-reviews
 admin topics create persistent://${TENANT}/default/rr-restaurant-anomalies
 ```
 
-- **2.4 - List the topics**
+**2.4 - List the topics**
 
 ```
 admin topics list ${TENANT}/default
@@ -170,7 +169,7 @@ Let's dig into what those topics are used for. The will be populated one after t
 | `rr-restaurant-anomalies`| The analyzer will reject reviews there|
 
 
-- **2.5 - Exit `pulsar-shell`**
+**2.5 - Exit `pulsar-shell`**
 
 ```bash
 exit
