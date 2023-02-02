@@ -24,7 +24,7 @@ Have you ever wondered what it takes to design a distributed data processing sol
     </tr>
     <tr>
         <td>09:00 - 09:45</td>
-        <td><b><a href="https://github.com/DataStax-Academy/cassandra-for-data-engineers/wiki/Solution-Architecture">Solution Architecture</a></b>
+        <td><b><a href="https://github.com/DataStax-Academy/cassandra-for-data-engineers/wiki/Solution-Architecture">Solution Architecture</a</b>
         </td>
     </tr>
     <tr>
@@ -33,7 +33,9 @@ Have you ever wondered what it takes to design a distributed data processing sol
     </tr>
     <tr>
         <td>10:00 - 10:45</td>
-        <td><b><a href="https://github.com/DataStax-Academy/cassandra-for-data-engineers/wiki/Storage-in-Cassandra">Storage in Cassandra</a></b>   
+        <td><b><a href="https://github.com/DataStax-Academy/cassandra-for-data-engineers/wiki/Storage-in-Cassandra">Application Development</a></b><ul>
+<li><a href="https://github.com/DataStax-Academy/cassandra-for-data-engineers/blob/main/courses/2%20-%20Storage%20in%20Cassandra.pdf">slides</a></li>
+<li><a href="https://github.com/DataStax-Academy/cassandra-for-data-engineers/wiki/Storage-in-Cassandra">labs</a></li></ul>
         </td>
     </tr>
     <tr>
@@ -42,7 +44,7 @@ Have you ever wondered what it takes to design a distributed data processing sol
     </tr>
     <tr>
         <td>11:00 - 12:00</td>
-        <td><b><a href="https://github.com/DataStax-Academy/cassandra-for-data-engineers/wiki/Event-Streaming">Event Streaming and Cdc</a></b></td>
+        <td><b><a href="https://github.com/DataStax-Academy/cassandra-for-data-engineers/wiki/Event-Streaming">Event Streaming</a></b></td>
     </tr>
     <tr>
         <td>12:00 - 01:00</td>
