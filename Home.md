@@ -29,7 +29,7 @@ Have you ever wondered what it takes to design a distributed data processing sol
     </tr>
     <tr>
         <td>09:45 - 10:00</td>
-        <td><img src="https://user-images.githubusercontent.com/726536/215512152-a0f9fe6c-6c75-45e4-9cab-ce54f3521dfd.png" height="100px"/></td>
+        <td><img src="https://user-images.githubusercontent.com/726536/215512152-a0f9fe6c-6c75-45e4-9cab-ce54f3521dfd.png" height="50px"/></td>
     </tr>
     <tr>
         <td>10:00 - 10:45</td>
@@ -40,7 +40,7 @@ Have you ever wondered what it takes to design a distributed data processing sol
     </tr>
     <tr>
         <td>10:45 - 11:00</td>
-        <td><img src="https://user-images.githubusercontent.com/726536/215512152-a0f9fe6c-6c75-45e4-9cab-ce54f3521dfd.png" height="100px"/></td>
+        <td><img src="https://user-images.githubusercontent.com/726536/215512152-a0f9fe6c-6c75-45e4-9cab-ce54f3521dfd.png" height="50px"/></td>
     </tr>
     <tr>
         <td>11:00 - 12:00</td>
@@ -56,7 +56,7 @@ Have you ever wondered what it takes to design a distributed data processing sol
     </tr>
     <tr>
         <td>02:00 - 02:15</td>
-        <td><img src="https://user-images.githubusercontent.com/726536/215512152-a0f9fe6c-6c75-45e4-9cab-ce54f3521dfd.png" height="100px"/></td>
+        <td><img src="https://user-images.githubusercontent.com/726536/215512152-a0f9fe6c-6c75-45e4-9cab-ce54f3521dfd.png" height="50px"/></td>
     </tr>
     <tr>
         <td>02:15 - 03:00</td>
