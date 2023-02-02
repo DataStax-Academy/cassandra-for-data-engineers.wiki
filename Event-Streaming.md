@@ -6,7 +6,9 @@
 - [01. Pulsar Functions](#01--configuration)
 - [02. Pulsar I/O](#02--start-application)
 
-### Lab1 - Database Initialization
+<hr>
+
+### LAB3 - Pulsar Initialization
 
 #### `✅.01`- Create a tenant
 
@@ -21,11 +23,15 @@ export TENANT="booking-$(tr -dc a-z0-9 </dev/urandom | head -c 9 ; echo '')"
 echo $TENANT
 ```
 
-> 🖥️ `output`
->
-> ```
-> booking-abcdefghi
->```
+<p/>
+<details>
+<summary><b>🖥️ Show Expected Output</b></summary>
+<p>
+<pre>
+booking-abcdefghi
+</pre>
+</p>
+</details>
 
 **1.2 - Create a Tenant with CLI**
 
