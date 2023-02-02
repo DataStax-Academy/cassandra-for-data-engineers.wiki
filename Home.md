@@ -42,7 +42,7 @@ Have you ever wondered what it takes to design a distributed data processing sol
     </tr>
     <tr>
         <td>11:00 - 12:00</td>
-        <td>Event Streaming and Cdc</td>
+        <td><b><a href="https://github.com/DataStax-Academy/cassandra-for-data-engineers/wiki/Event-Streaming">Event Streaming and Cdc</a></b></td>
     </tr>
     <tr>
         <td>12:00 - 01:00</td>
