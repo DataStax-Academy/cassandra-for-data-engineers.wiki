@@ -1,6 +1,6 @@
 **LAB3 - Pulsar Initialization**
 - [01. Create a tenant](#01--create-a-tenant)
-- [02. Explore Pulsar and create topics](#)
+- [02. Explore Pulsar and create topics](#02--explore-pulsar-and-create-topics)
 
 **LAB4 - Streaming Components**
 - [01. Pulsar Functions](#01--configuration)
@@ -8,11 +8,11 @@
 
 <hr>
 
-### LAB3 - Pulsar Initialization
+## LAB3 - Pulsar Initialization
 
-#### `✅.01`- Create a tenant
+### 3.1 Create tenant
 
-**1.1 - Create a unique identifier**
+#### `✅ 3.1.a` - Create a unique identifier
 
 > **Note**: Your tenant name must start with a lowercase alphabetic character. It can only contain lowercase alphanumeric characters, and hyphens (kebab-case), and the maximum length is 25.
 
@@ -23,17 +23,13 @@ export TENANT="booking-$(tr -dc a-z0-9 </dev/urandom | head -c 9 ; echo '')"
 echo $TENANT
 ```
 
-<p/>
-<details>
-<summary><b>🖥️ Show Expected Output</b></summary>
-<p>
-<pre>
-booking-abcdefghi
-</pre>
-</p>
-</details>
+> 🖥️ `output`
+>
+> ```
+> booking-abcdefghi
+>```
 
-**1.2 - Create a Tenant with CLI**
+#### `✅ 3.1.b` - Create a Tenant with CLI
 
 You can create a tenant from the user interface using [this tutorial](https://docs.datastax.com/en/astra-streaming/docs/astream-quick-start.html#create-a-tenant) but we will not use this today.
 
@@ -49,8 +45,7 @@ astra streaming create ${TENANT}
 > [ INFO ] - Tenant 'booking-abcdefghi' has being created.
 >```
 
-
-**1.3 - List your tenants**
+#### `✅ 3.1.c` - List your tenants
 
 ```bash
 astra streaming list
@@ -65,9 +60,9 @@ astra streaming list
 > | booking-abcdefghi.  | gcp       | us-east1       | active         |
 > +---------------------+-----------+----------------+----------------+
 
-#### `✅.02`- Explore Pulsar and create topics
+### 3.2 - Explore Pulsar and create topics
 
-**2.1 - Start Pulsar Shell**
+#### `✅ 3.2.a` - Start Pulsar Shell
 
 > **Note** Pulsar shell is a fast and flexible shell for Pulsar cluster management, messaging, and more. It's great for quickly switching between different clusters, and can modify cluster or tenant configurations in an instant.
 
