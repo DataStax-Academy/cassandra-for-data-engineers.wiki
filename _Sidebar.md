@@ -15,5 +15,7 @@
 
 <h3><a href="https://github.com/DataStax-Academy/cassandra-for-data-engineers/wiki/Machine-Learning">Machine Learning</a></h3>
 <li><a href="https://github.com/DataStax-Academy/cassandra-for-data-engineers/blob/main/courses/2%20-%20Storage%20in%20Cassandra.pdf">SlideDeck</a>
-
+<li><a href="#">LAB5 - NLP Model design</a>
+<li><a href="#">LAB6 - Time-based AI model design</a>
+<li><a href="#">LAB7 - Deploy AI Models</a>
 
