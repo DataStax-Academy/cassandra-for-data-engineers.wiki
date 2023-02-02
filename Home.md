@@ -33,7 +33,7 @@ Have you ever wondered what it takes to design a distributed data processing sol
     </tr>
     <tr>
         <td>10:00 - 10:45</td>
-        <td><b><a href="https://github.com/DataStax-Academy/cassandra-for-data-engineers/wiki/Storage-in-Cassandra">Application Development</a></b><ul>
+        <td><b><a href="https://github.com/DataStax-Academy/cassandra-for-data-engineers/wiki/Web-Application-Development">Application Development</a></b><ul>
 <li><a href="https://github.com/DataStax-Academy/cassandra-for-data-engineers/blob/main/courses/2%20-%20Storage%20in%20Cassandra.pdf">slides</a></li>
 <li><a href="https://github.com/DataStax-Academy/cassandra-for-data-engineers/wiki/Storage-in-Cassandra">labs</a></li></ul>
         </td>
