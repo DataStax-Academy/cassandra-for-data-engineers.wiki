@@ -50,7 +50,7 @@ Have you ever wondered what it takes to design a distributed data processing sol
     </tr>
     <tr>
         <td>01:00 - 02:00</td>
-        <td>Machine Learning</td>
+        <td><b><a href="https://github.com/DataStax-Academy/cassandra-for-data-engineers/wiki/Machine-Learning">Machine Learning</b></a></td>
     </tr>
     <tr>
         <td>02:00 - 02:15</td>
