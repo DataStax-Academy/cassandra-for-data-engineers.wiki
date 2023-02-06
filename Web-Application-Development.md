@@ -270,7 +270,7 @@ AND city='Amsterdam'
 AND pitch='Canals, museums, and liberal culture';
 ```
 
-- **Check the content of the table `locations`
+- **Check the content of the table `locations`**
 
 ```sql
 select * from locations;
@@ -287,7 +287,7 @@ select * from locations;
 >        hotels |          Spain | Barcelona | Architecture, delicious cuisine, and lively atmosphere |         264
 >        hotels | United Kingdom |    London |        Vibrant with a bustling cosmopolitan atmosphere |         356
 
-- **Create the 3 tables `hotel_details`, `hotels_by_location`, `reviews_by_hotel`**
+- **Create the differnt tables**
 
 ```sql
 CREATE TABLE IF NOT EXISTS hotel_details (
@@ -333,9 +333,30 @@ CREATE TABLE IF NOT EXISTS reviews_by_hotel (
    flag_validated              boolean,
    PRIMARY KEY ((hotel_uid), review_uid)
 ) WITH CLUSTERING ORDER BY (review_uid DESC);
+
+CREATE TABLE IF NOT EXISTS users (
+   email           text,
+   lastname        text,
+   firstname       text,
+   nationality     text,
+   password        text,
+   flag_validated  boolean,
+   flag_blocked    boolean,
+   PRIMARY KEY ((email))
+);
+
+CREATE TABLE IF NOT EXISTS events_by_user (
+   email       text,
+   uid         timeuuid,
+   action      text,
+   target_type text,
+   target_uid  text,
+   PRIMARY KEY ((email), uid )
+) WITH CLUSTERING ORDER BY (uid DESC);
+
 ```
 
-- You have now 4 tables
+- You have now 6 tables
 
 ```cql
 describe tables;
@@ -344,7 +365,8 @@ describe tables;
 > 🖥️ `output`
 >
 > ```
-> hotel_details  hotels_by_location  locations  reviews_by_hotel
+> events_by_user  hotels_by_location  reviews_by_hotel      
+> hotel_details   locations           users     
 > ```
 
 - **You can now quit `cqlsh` with `quit` command**
@@ -386,7 +408,7 @@ astra db load data_engineer -k booking \
 > --dsbulk.log.checkpoint.file=/workspace/cassandra-for-data-engineers/logs/LOAD_20230130-122602-093960/checkpoint.csv
 > ```
 
-- Display an extract of the table.
+- **Display an extract of the table.**
 
 ```
 astra db cqlsh data_engineer \
@@ -416,7 +438,7 @@ astra db cqlsh data_engineer \
 > ```
 
 
-- Populate table `hotels_by_location` from the csv
+- **Populate table `hotels_by_location` from the csv**
 
 ```
 astra db load data_engineer -k booking \
