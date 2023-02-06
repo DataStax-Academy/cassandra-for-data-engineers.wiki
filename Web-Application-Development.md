@@ -15,41 +15,41 @@
 
 ### Lab1 - Database Initialization
 
-#### `✅.01`- Create an Astra Account
+#### 1.1 - Create an Astra Account
 
 **Datastax Astra:**
 Datastax Astra is a cloud-native, fully managed database-as-a-service (DBaaS) based on Apache Cassandra. It provides a scalable, performant and highly available database solution without the operational overhead of managing Cassandra clusters. Astra supports both SQL and NoSQL APIs, and includes features like backup and restore, monitoring and alerting, and access control. It enables developers to focus on application development while the database infrastructure is managed by Datastax.
 
-- Access [https://astra.datastax.com](https://astra.datastax.com) and register with `Google` or `Github` account
+- `✅ 1.1.a` - Access [https://astra.datastax.com](https://astra.datastax.com) and register with `Google` or `Github` account
 
 ![](https://github.com/DataStax-Academy/cassandra-for-data-engineers/blob/main/images/setup-astra-1.png?raw=true)
 
-#### `✅.02`- Create an Astra Token
+#### 1.2 - Create an Astra Token
 
-- Locate `Settings` (#1) in the menu on the left, then `Token Management` (#2) 
+- `✅ 1.2.1` Locate `Settings` (#1) in the menu on the left, then `Token Management` (#2) 
 
-- Select the role `Organization Administrator` before clicking `[Generate Token]`
+- `✅ 1.2.b`Select the role `Organization Administrator` before clicking `[Generate Token]`
 
 ![](https://github.com/DataStax-Academy/cassandra-for-data-engineers/blob/main/images/setup-astra-2.png?raw=true)
 
-- Copy your token in the clip board. With this token we will now create what is needed for the training.
+- `✅ 1.2.c` - Copy your token in the clipboard. With this token we will now create what is needed for the training.
 
 ![](https://github.com/DataStax-Academy/cassandra-for-data-engineers/blob/main/images/setup-astra-3.png?raw=true)
 
-#### `✅.03`- Open your Environment
+#### 1.3 - Open your Environment
 
 **Gitpod:**
 Gitpod is a cloud-based integrated development environment (IDE) that allows developers to build, test and run applications directly in their web browser. It provides preconfigured dev environments for GitHub projects, so developers can start coding immediately without setting up local environment. Gitpod saves time and streamlines the development process.
 
-> ↗️ _Right Click and select open as a new Tab..._
+> `✅ 1.3.a` ↗️ _Right Click and select open as a new Tab..._
 >
 > [![Open in Gitpod](https://gitpod.io/button/open-in-gitpod.svg)](https://gitpod.io/#https://github.com/DataStax-Academy/cassandra-for-data-engineers)
 
-#### `✅.04`- Setup Astra CLI
+#### 1.4 - Setup Astra CLI
 
 **Astra CLI:** The Astra CLI is a command-line interface (CLI) tool for managing Apache Cassandra databases hosted on Datastax Astra. It allows developers to perform tasks like creating and managing databases, executing Cassandra queries, and managing security and access control. The Astra CLI simplifies database management and provides an alternative to the Astra web interface, enabling automation and integration with other tools and workflows.
 
-- **Locate the terminal called `setup` and check that the CLI is available**
+- `✅ 1.4.a` **Locate the terminal called `setup` and check that the CLI is available**
 
 ```
 astra --version
@@ -62,7 +62,7 @@ astra --version
 > 0.2
 > ```
 
-- **Trigger the setup command**
+- `✅ 1.4.b` **Trigger the setup command**
 
 ```
 astra setup
@@ -86,7 +86,7 @@ astra setup
 > $ Enter an Astra token:
 > ```
 
-- **Provide your token as asked (starting witg AstraCS:..)**
+- `✅ 1.4.c` **Provide your token as asked (starting witg AstraCS:..)**
 
 > 🖥️ `output`
 >
@@ -95,7 +95,7 @@ astra setup
 > [OK]    Enter 'astra help' to list available commands.
 > ```
 
-- **List your existing Users.**
+- `✅ 1.4.d` **List your existing Users.**
 
 ```bash
 astra user list
@@ -111,9 +111,9 @@ astra user list
 > +--------------------------------------+-----------------------------+---------------------+
 > ```
 
-#### `✅.05`- Create database
+#### 1.5 - Create database
 
-- **Create database `data_engineer` with keyspace `booking`**
+- `✅ 1.5.a` **Create database `data_engineer` with keyspace `booking`**
 
 ```bash
 astra db create data_engineer -k booking --if-not-exist --wait
@@ -145,7 +145,7 @@ astra db create data_engineer -k booking --if-not-exist --wait
 > [OK]    Database 'data_engineer' is ready.
 > ```
 
-- **Check the status of database `data_engineer`**
+- `✅ 1.5.b` **Check the status of database `data_engineer`**
 
 ```bash
 astra db status data_engineer
@@ -157,7 +157,7 @@ astra db status data_engineer
 > [ INFO ] - Database 'data_engineer' has status 'ACTIVE'
 > ```
 
-- Get the informations for your database including the keyspace list
+- `✅ 1.5.c` **Get the informations for your database including the keyspace list**
 
 ```bash
 astra db get data_engineer
