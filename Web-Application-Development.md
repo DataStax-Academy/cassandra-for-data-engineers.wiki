@@ -26,7 +26,7 @@ Datastax Astra is a cloud-native, fully managed database-as-a-service (DBaaS) ba
 
 #### 1.2 - Create an Astra Token
 
-- `✅ 1.2.1` Locate `Settings` (#1) in the menu on the left, then `Token Management` (#2) 
+- `✅ 1.2.a` Locate `Settings` (#1) in the menu on the left, then `Token Management` (#2) 
 
 - `✅ 1.2.b`Select the role `Organization Administrator` before clicking `[Generate Token]`
 
@@ -185,9 +185,9 @@ astra db get data_engineer
 > +------------------------+-----------------------------------------+
 > ```
 
-#### `✅.06`- Create schema
+#### 1.6 - Create schema
 
-- **Start `cqlsh` on the database**
+- `✅ 1.6.a` **Start `cqlsh` on the database**
 
 ```bash
 astra db cqlsh data_engineer -k booking
@@ -207,7 +207,7 @@ astra db cqlsh data_engineer -k booking
 > token@cqlsh:booking> 
 >
 
-- **The keyspace is empty, list the tables**
+- `✅ 1.6.b` **The keyspace is empty, list the tables**
 
 ```
 describe tables;
@@ -221,7 +221,7 @@ describe tables;
 > token@cqlsh:booking> 
 > ```
 
-- **Create table `locations` and populate with referential data**
+- `✅ 1.6.c` **Create table `locations` and populate with referential data**
 
 ```sql
 CREATE TABLE IF NOT EXISTS locations (
@@ -270,7 +270,7 @@ AND city='Amsterdam'
 AND pitch='Canals, museums, and liberal culture';
 ```
 
-- **Check the content of the table `locations`**
+- `✅ 1.6.d` **Check the content of the table `locations`**
 
 ```sql
 select * from locations;
@@ -287,7 +287,7 @@ select * from locations;
 >        hotels |          Spain | Barcelona | Architecture, delicious cuisine, and lively atmosphere |         264
 >        hotels | United Kingdom |    London |        Vibrant with a bustling cosmopolitan atmosphere |         356
 
-- **Create the differnt tables**
+- `✅ 1.6.e` **Create the differnt tables**
 
 ```sql
 CREATE TABLE IF NOT EXISTS hotel_details (
@@ -356,7 +356,7 @@ CREATE TABLE IF NOT EXISTS events_by_user (
 
 ```
 
-- You have now 6 tables
+- `✅ 1.6.f` **You have now 6 tables**
 
 ```cql
 describe tables;
@@ -375,7 +375,7 @@ describe tables;
 quit;
 ```
 
-#### `✅.07`- Import Dataset
+#### 1.7 - Import Dataset
 
 - Populate table `hotel_details` from the csv
 
@@ -408,7 +408,7 @@ astra db load data_engineer -k booking \
 > --dsbulk.log.checkpoint.file=/workspace/cassandra-for-data-engineers/logs/LOAD_20230130-122602-093960/checkpoint.csv
 > ```
 
-- **Display an extract of the table.**
+- `✅ 1.7.a` **Display an extract of the table.**
 
 ```
 astra db cqlsh data_engineer \
@@ -437,8 +437,7 @@ astra db cqlsh data_engineer \
 > (10 rows)
 > ```
 
-
-- **Populate table `hotels_by_location` from the csv**
+- `✅ 1.7.b` **Populate table `hotels_by_location` from the csv**
 
 ```
 astra db load data_engineer -k booking \
@@ -453,7 +452,7 @@ astra db load data_engineer -k booking \
 > 1,261 |      0 |  1,078 | 153.92 | 206.57 | 206.57 |   28.02
 > ```
 
-- Populate table `reviews_by_hotel` from the csv
+- `✅ 1.7.c` **Populate table `reviews_by_hotel` from the csv**
 
 ```
 astra db load data_engineer -k booking \
@@ -470,36 +469,36 @@ astra db load data_engineer -k booking \
 
 ## Lab2 - User Interface
 
-#### `✅.01`- Configuration
+#### 2.1 - Configuration
 
-- Access the folder of the web ui
+- `✅ 2.1.a` **Access the folder of the web ui**
 
 ```
 cd /workspace/cassandra-for-data-engineers/labs/lab2-user-interface/hotel-reviews-ui
 ```
 
-- Create the environment file `.env`
+- `✅ 2.1.b` **Create the environment file `.env`**
 
 ```
 astra db create-dotenv data_engineer -k booking
 ```
 
-- **Check the content with:**
+- `✅ 2.1.c` **Check the content with:**
 
 ```
 cat .env | grep ASTRA
 ```
 
-#### `✅.02`- Start Application
+#### 2.2 - Start Application
 
-- **Install dependencies with `npm`**
+- `✅ 2.2.a` **Install dependencies with `npm`**
 
 ```
 npm install -g netlify-cli
 npm install
 ```
 
-- **Start the application with the following**
+- `✅ 2.2.b` **Start the application with the following**
 
 ```
 netlify dev
@@ -532,7 +531,7 @@ netlify dev
 > react-scripts start
 > ```
 
-- **In a second terminal open the preview with the following**
+- `✅ 2.2.c` **In a second terminal open the preview with the following**
 
 ```
 gp preview $(gp url 8888)
@@ -546,23 +545,23 @@ gp preview $(gp url 8888)
 gp url 8888
 ```
 
-#### `✅.03`- Netlify Functions
+#### 2.3 - Netlify Functions
 
 To access data the application is using netlify functions. 
 
-- **Open a function**
+- `✅ 2.3.a` **Open a function**
 
 ```
 gp open /workspace/cassandra-for-data-engineers/labs/lab2-user-interface/hotel-reviews-ui/functions/getLocations.js
 ```
 
-- **Access the data with the following get** _(the application must run)_
+- `✅ 2.3.b` **Access the data with the following get** _(the application must run)_
 
 ```
 gp preview $(gp url 8888)/.netlify/functions/getLocations
 ```
 
-#### `✅.04`- Netlify Deployment
+#### 2.4 - Netlify Deployment
 
 [![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/DataStax-Academy/cassandra-for-data-engineers)
 
