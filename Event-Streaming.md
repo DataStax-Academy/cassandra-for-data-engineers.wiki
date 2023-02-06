@@ -1,10 +1,10 @@
 **LAB3 - Pulsar Initialization**
-- [01. Create a tenant](#01--create-a-tenant)
-- [02. Explore Pulsar and create topics](#02--explore-pulsar-and-create-topics)
+- [3.1 - Create a tenant](#31-create-tenant)
+- [3.2 - Explore Pulsar and create topics](#32--explore-pulsar-and-create-topics)
 
 **LAB4 - Streaming Components**
-- [01. Pulsar Functions](#01--configuration)
-- [02. Pulsar I/O](#02--start-application)
+- [4.1 -  Pulsar Functions](#41--configuration)
+- [4.2 - Pulsar I/O](#42--start-application)
 
 <hr>
 
@@ -89,7 +89,7 @@ astra streaming pulsar-shell ${TENANT}
 > default(pulsar-gcp-useast2.streaming.datastax.com)> 
 > ```
 
-**2.2 - Show namespaces in `pulsar-shell`**
+#### `✅ 3.2.b` - Show namespaces in `pulsar-shell`
 
 ```bash
 admin namespaces list ${TENANT}
@@ -101,7 +101,7 @@ admin namespaces list ${TENANT}
 > booking-abcdefghi/default
 >```
 
-- **2.3 - Show topics in `pulsar-shell` (empty)**
+#### `✅ 3.2.c` - Show topics in `pulsar-shell` (empty)
 
 ```bash
 admin topics list ${TENANT}/default
@@ -113,7 +113,7 @@ admin topics list ${TENANT}/default
 > <empty>
 >```
 
-**2.3 - Create our 4 working topics, one command after the other.**
+#### `✅ 3.2.d` - Create our 4 working topics, one command after the other
 
 - `rr-raw-in`
 
@@ -139,7 +139,7 @@ admin topics create persistent://${TENANT}/default/rr-restaurant-reviews
 admin topics create persistent://${TENANT}/default/rr-restaurant-anomalies
 ```
 
-**2.4 - List the topics**
+#### `✅ 3.2.e` - List the topics
 
 ```
 admin topics list ${TENANT}/default
