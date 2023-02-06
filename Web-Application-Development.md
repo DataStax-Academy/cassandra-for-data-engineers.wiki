@@ -1,17 +1,17 @@
 **LAB1 - Database Initialization**
-- [1.1 Create an Astra Account](#11---create-an-astra-account)
-- [1.2 Create an Astra Token](#12---create-an-astra-token)
-- [1.3 Open your Environment](#13---open-your-environment)
-- [1.4 Setup Astra CLI](#14---setup-astra-cli)
-- [1.5 Create Database](#15---create-database)
-- [1.6 Create Schema](#16---create-schema)
-- [1.7 Import Dataset](#17---import-dataset)
+- [1.1 - Create an Astra Account](#11---create-an-astra-account)
+- [1.2 - Create an Astra Token](#12---create-an-astra-token)
+- [1.3 - Open your Environment](#13---open-your-environment)
+- [1.4 - Setup Astra CLI](#14---setup-astra-cli)
+- [1.5 - Create Database](#15---create-database)
+- [1.6 - Create Schema](#16---create-schema)
+- [1.7 - Import Dataset](#17---import-dataset)
 
 **LAB2 - User Interface**
-- [2.1 Configuration](#21---configuration)
-- [2.2 Start Application](#22---start-application)
-- [2.3 Netlify Functions](#23---netlify-functions)
-- [2.4 Netlify Deployment](#24---netlify-deployment)
+- [2.1 - Configuration](#21---configuration)
+- [2.2 - Start Application](#22---start-application)
+- [2.3 - Netlify Functions](#23---netlify-functions)
+- [2.4 - Netlify Deployment](#24---netlify-deployment)
 
 ### Lab1 - Database Initialization
 
